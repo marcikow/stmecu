@@ -7,7 +7,7 @@ def load_profile_data():
     return data
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-CALIBRATION_DIR = PROJECT_ROOT / "calibration" / "profiles.jason"
+CALIBRATION_DIR = PROJECT_ROOT / "calibration" / "profiles.json"
 
 
 def validate_map(data, profile_name, map_name):
