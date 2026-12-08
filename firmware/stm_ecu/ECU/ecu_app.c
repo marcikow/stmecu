@@ -48,7 +48,7 @@ void ecu_loop(void)
 		split_x10(ht_c, &ht_w, &ht_f);
 
 		char msg[96];
-		int len = snprintf(msg, sizeof(msg), "TELEM,RPM=0,MAP=0.0,BT=%d.%d,HT=%d.%d\r\n", bt_w, bt_f, ht_w, ht_f);
+		int len = snprintf(msg, sizeof(msg), "TELEM,RPM=0,MAP=0.0,TPS=0.0,BT=%d.%d,HT=%d.%d\r\n", bt_w, bt_f, ht_w, ht_f);
 		if (len > 0)
 		{
 			HAL_UART_Transmit(&hcom_uart[COM1], (uint8_t *)msg, (uint16_t)len, 50);
