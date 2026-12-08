@@ -25,3 +25,9 @@ Thumbs.db
 
 # Python package build artifacts
 **/*.egg-info/
+
+# Cube MX
+**/Debug/
+**/Release/
+
+.metadata/
